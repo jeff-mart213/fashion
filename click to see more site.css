@@ -1,0 +1,209 @@
+.jennycoutre{
+    font-size: 40px;
+    font-family: algerian;
+    color: white;
+}
+.jenycou{
+    margin-left: 50px;
+}
+
+.menu-icon{
+    width: 100%;
+    height: 37px;
+    background-color:black;
+    position: fixed;
+    left: 0%;
+    top: 0%;
+}
+.icon{
+    width: 30px;
+    height: 20px;
+    margin-top: 10px;
+    margin-left: 36px;
+}
+@media only screen and (max-width: 767px){
+    .icon{
+        margin-left: 360px;
+    }
+}
+
+.navigation-bar{
+    width: 300px;
+    height: 646px;
+    position: absolute;
+    top: 37px;
+    left: 0px;
+    background-color: black;
+}
+@media only screen and (max-width: 767px){
+    .navigation-bar{
+        display: none;
+    }
+}
+.dot{
+    list-style: none;
+    font-size: 15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    margin-left: 15px;
+    color: white;
+}
+.avaliable-for{
+    font-family: gabriola;
+    font-size: 18px;
+    margin-left: 50px;
+    color: white;
+}
+.jjeenn{
+    font-family: gabriola;
+    font-size: 18px;
+    margin-left: 50px; 
+    color: white;  
+}
+
+
+
+
+
+
+.container{
+    width: 1060px;
+    height: 666px;
+    background-color: orange;
+    margin-left: 290px;
+    margin-top: 17px;
+}
+@media only screen and (max-width: 767px){
+    .container{
+        margin-left: 0;
+        width: 100%;
+        height: 3830px;
+    }
+}
+.shop{
+    margin-left: 50px;
+    margin-top: 10px;
+    width: 200px;
+    height: 275px;
+    background-image: url(image/images.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: 5px 5px 5px rgb(20, 20, 20);
+}
+@media only screen and (max-width: 767px){
+    .shop{
+        width: 300px;
+        height: 400px;
+        margin-top: 70px;
+        margin-left: 50px;
+    }
+}
+.shop-p{
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    font-size: 50px;
+    font-family: cursive;
+    text-align: center;
+}
+.flex-img{
+    display: flex;
+}
+@media only screen and (max-width: 767px){
+    .flex-img{
+        display: inline;
+    }
+}
+.corsetimg2{
+    width: 200px;
+    height: 275px;
+    margin-left: 50px;
+    margin-top: 10px;
+    box-shadow: 5px 5px 5px rgb(20, 20, 20);
+}
+@media only screen and (max-width: 767px){
+    .corsetimg2{
+        width: 300px;
+        height: 400px;
+    }
+}
+.blazerimg{
+    width: 200px;
+    height: 275px;
+    margin-left: 50px;
+    margin-top: 10px;
+    box-shadow: 5px 5px 5px rgb(20, 20, 20);
+}
+@media only screen and (max-width: 767px){
+    .blazerimg{
+        width: 300px;
+        height: 400px;
+    }
+}
+.weddingimg{
+    width: 200px;
+    height: 275px;
+    margin-left: 50px;
+    margin-top: 10px;
+    box-shadow: 5px 5px 5px rgb(20, 20, 20);
+} 
+@media only screen and (max-width: 767px){
+    .weddingimg{
+        width: 300px;
+        height: 400px;
+    }
+}
+
+/****second flexing image******/
+.corsetimg1{
+    width: 200px;
+    height: 275px;
+    margin-left: 50px;
+    margin-top: 35px;
+    box-shadow: 5px 5px 5px rgb(20, 20, 20);
+}
+@media only screen and (max-width: 767px){
+    .corsetimg1{
+        width: 300px;
+        height: 400px;
+    }
+}
+.corsetimg{
+    width: 200px;
+    height: 275px;
+    margin-left: 50px;
+    margin-top: 35px;
+    box-shadow: 5px 5px 5px rgb(20, 20, 20);
+}
+@media only screen and (max-width: 767px){
+    .corsetimg{
+        width: 300px;
+        height: 400px;
+    }
+}
+.blazerimg3{
+    width: 200px;
+    height: 275px;
+    margin-left: 50px;
+    margin-top: 35px;
+    box-shadow: 5px 5px 5px rgb(20, 20, 20);
+}
+@media only screen and (max-width: 767px){
+    .blazerimg3{
+        width: 300px;
+        height: 400px;
+    }
+}
+.readymade{
+    width: 200px;
+    height: 275px;
+    margin-left: 50px;
+    margin-top: 35px;
+    box-shadow: 5px 5px 5px rgb(20, 20, 20);
+} 
+@media only screen and (max-width: 767px){
+    .readymade{
+        width: 300px;
+        height: 400px;
+    }
+}

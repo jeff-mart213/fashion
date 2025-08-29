@@ -1,0 +1,83 @@
+.header{
+    width: 100%;
+    height: 681px;
+    background-image: url(image/WhatsApp\ Image\ 2024-10-23\ at\ 15.38.05.jpeg);
+    background-size: contain;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.transparent-background{
+    width: 100%;
+    height: 681px;
+    background-color: rgba(0, 0, 0, 0.185);
+    position: absolute;
+
+}
+.jennys-couture{
+    font-size: 70px;
+    font-family: algerian;
+    font-weight: bold;
+    color: white;
+    padding-left: 370px;
+    padding-top: 180px;
+}
+@media only screen and (max-width: 767px){
+    .jennys-couture{
+        padding-left: 0px;
+        padding-top: 140px;
+        text-align: center;
+        font-size: 60px;
+        text-decoration: underline orange;
+    }
+}
+.jennys-couture:hover{
+    text-decoration: underline white;
+}
+@media only screen and (max-width: 767px){
+    .jennys-couture:hover{
+        text-decoration: underline;
+    }
+       
+}
+.anotherbox{
+    width: 500px;
+    height: 230px;
+    text-align: justify;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    background-image: url(image/industrial-sewing-1000ppi-width-rectangular.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    margin-left: 425px;
+    margin-top: -70px;
+    border-radius: 10px;
+    display: none;
+}
+@media only screen and (max-width: 767px){
+    .anotherbox{
+        margin-left: 0;
+        width: 100%;
+        font-size: 16px;
+    }
+}
+.jennifer-bios-transparentbg{
+    background-color: rgba(0, 0, 0, 0.726);
+    
+}
+.click-to-see-more{
+    background-color: rgba(245, 245, 245, 0.623);
+    color: red;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+.click-to-see-more:hover{
+    text-decoration: underline;
+}
+@media only screen and (max-width: 767px){
+    .click-to-see-more{
+        text-decoration: underline red;
+    }
+}

@@ -1,0 +1,154 @@
+.jennycoutre{
+    font-size: 40px;
+    font-family: algerian;
+    color: white;
+}
+.jenycou{
+    margin-left: 50px;
+}
+
+.menu-icon{
+    width: 100%;
+    height: 37px;
+    background-color:black;
+    position: fixed;
+    left: 0%;
+    top: 0%;
+}
+.icon{
+    width: 30px;
+    height: 20px;
+    margin-top: 10px;
+    margin-left: 36px;
+}
+@media only screen and (max-width: 767px){
+    .icon{
+        margin-left: 360px;
+    }
+}
+
+.navigation-bar{
+    width: 300px;
+    height: 646px;
+    position: absolute;
+    top: 37px;
+    left: 0px;
+    background-color: black;
+}
+@media only screen and (max-width: 767px){
+    .navigation-bar{
+        display: none;
+    }
+}
+.dot{
+    list-style: none;
+    font-size: 15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    margin-left: 15px;
+    color: white;
+}
+.avaliable-for{
+    font-family: gabriola;
+    font-size: 18px;
+    margin-left: 50px;
+    color: white;
+}
+.jjeenn{
+    font-family: gabriola;
+    font-size: 18px;
+    margin-left: 50px; 
+    color: white;  
+}
+
+
+
+
+
+
+.container{
+    width: 1060px;
+    height: 666px;
+    background-color: orange;
+    margin-left: 290px;
+    margin-top: 17px;
+}
+@media only screen and (max-width: 767px){
+    .container{
+        margin-left: 0;
+        width: 100%;
+        height: 683px;
+    }
+}
+/***inside the container*****/
+.jennys-couturemobile{    
+    font-size: 40px;
+    font-family: algerian;
+    font-weight: bold;
+    color: white;
+    display: none;
+}
+@media only screen and (max-width: 767px){
+    .jennys-couturemobile{
+        display: block;
+        margin-top: 10px;
+    }
+}
+.marquee-div{
+    background-color: rgb(131, 128, 128);
+    height: 40px;
+    display: none;
+}
+@media only screen and (max-width: 767px){
+    .marquee-div{
+        display: block;
+        margin-top: -37px;
+    }
+}
+.scrollimageleft{
+    font-size: 25px;
+    font-family: gabriola;
+    color: white;
+    font-weight: bold;
+}
+
+
+
+.portimgsize{
+    margin-top: -10px;
+    margin-left: -10px;
+    width: 500px;
+    height: 620px;
+    box-shadow: 5px 5px 5px rgb(20, 20, 20);
+}
+
+@media only screen and (max-width: 767px){
+    .portimgsize{
+        width: 360px;
+        height: 440px;
+    }
+}
+.scroll-container{
+    overflow: auto;
+    white-space: nowrap;
+    padding: 10px;
+}
+.p1corset{
+    background-color: rgba(0, 0, 0, 0.582);
+    width: 940px;
+    height: 90px;
+    text-align: center;
+    margin-top: -104px;
+    margin-left: 80px;
+    position: absolute;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+@media only screen and (max-width: 767px){
+    .p1corset{
+        margin-top: -193px;
+        width: 400px;
+        height: 180px;
+        margin-left: 0px;
+    }
+}
